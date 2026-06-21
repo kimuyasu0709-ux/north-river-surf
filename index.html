@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North River Surf | 石川県内灘町のサーフショップ</title>
+  <link rel="stylesheet" href="css/style.css?v=27">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="images/logo-white.png" alt="North River Surf" class="logo-img logo-img--white">
+        <img src="images/logo.png" alt="North River Surf" class="logo-img logo-img--black">
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-list__item active">HOME</a></li>
+          <li><a href="services.html" class="nav-list__item">SERVICES</a></li>
+          <li><a href="about.html" class="nav-list__item">ABOUT</a></li>
+          <li><a href="contact.html" class="nav-list__item">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="images/hero-shop.jpg"
+           alt="North River Surf 店舗（空撮）" class="hero__img">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">SURF<br>EVERY<br>DAY</h1>
+      <p class="hero__sub">内灘の海で、サーフィンスクール毎日開催中。</p>
+      <a href="#about" class="hero__btn js-smooth-scroll">
+        SCROLL DOWN <span class="btn-arrow">&#8964;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about__inner container">
+      <div class="about__content">
+        <p class="section-label section-label--accent">ABOUT US</p>
+        <h2 class="about__title">LIFE IS BETTER<br>WHEN YOU SURF.</h2>
+        <p class="about__text">私たちは、マリンスポーツを通じて自然の素晴らしさやライフスタイルの豊かさを伝えていきたいと考えています。</p>
+        <p class="about__text">すべての人が自分らしく、心地よく過ごせる場所として、マリンスポーツのある毎日を、ここから。</p>
+        <a href="about.html" class="btn-yellow">VIEW MORE <span>&rarr;</span></a>
+      </div>
+      <div class="about__img">
+        <img class="about__slide is-active" src="images/about/about-1.jpg" alt="内灘の海でサーフィンの練習をする様子">
+        <img class="about__slide" src="images/about/about-3.jpg" alt="" aria-hidden="true">
+        <img class="about__slide" src="images/about/about-5.jpg" alt="" aria-hidden="true">
+        <img class="about__slide" src="images/about/about-7.jpg" alt="" aria-hidden="true">
+        <div class="about__dots" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-label">SERVICES</p>
+      <h2 class="section-title">OUR SERVICES</h2>
+      <p class="section-desc">マリンスポーツをもっと身近に、もっと自由に。</p>
+
+      <div class="services__grid">
+
+        <!-- SCHOOL -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <img src="images/icons/icon-surfer.png" alt="School icon">
+          </div>
+          <div class="service-card__num">01</div>
+          <h3 class="service-card__title">SCHOOL</h3>
+          <p class="service-card__title-ja">スクール</p>
+          <p class="service-card__text">初心者から上級者まで、経験豊富なインストラクターが丁寧にサポートします。</p>
+          <div class="service-card__img">
+            <img src="surf_img/california_board_company_lp_non_icon_assets/01_images/service_school_lesson.png" alt="Surf school">
+          </div>
+          <a href="school.html" class="service-card__link">VIEW MORE <span>&rarr;</span></a>
+        </div>
+
+        <!-- RENTAL -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <img src="surf_img/california_board_company_lp_icons_png/03_service_rental_surfboard_badge.png" alt="Rental icon">
+          </div>
+          <div class="service-card__num">02</div>
+          <h3 class="service-card__title">RENTAL</h3>
+          <p class="service-card__title-ja">レンタル</p>
+          <p class="service-card__text">サーフボードやウェットスーツなど、必要なギアを手ぶらで気軽にレンタルできます。</p>
+          <div class="service-card__img">
+            <img src="surf_img/california_board_company_lp_non_icon_assets/01_images/service_rental_boards.png" alt="Surf rental">
+          </div>
+          <a href="rental.html" class="service-card__link">VIEW MORE <span>&rarr;</span></a>
+        </div>
+
+        <!-- ORDER -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <img src="images/icons/icon-wetsuit.png" alt="Order icon">
+          </div>
+          <div class="service-card__num">03</div>
+          <h3 class="service-card__title">ORDER</h3>
+          <p class="service-card__title-ja">オーダー</p>
+          <p class="service-card__text">体型やお好みに合わせた、ウェットスーツのフルオーダーを承ります。</p>
+          <div class="service-card__img">
+            <img src="surf_img/california_board_company_lp_non_icon_assets/01_images/service_space_rental_room.png" alt="オーダー">
+          </div>
+          <a href="order.html" class="service-card__link">VIEW MORE <span>&rarr;</span></a>
+        </div>
+
+        <!-- SHOP -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <img src="surf_img/california_board_company_lp_icons_png/02_service_shop_tshirt_badge.png" alt="Shop icon">
+          </div>
+          <div class="service-card__num">04</div>
+          <h3 class="service-card__title">SHOP</h3>
+          <p class="service-card__title-ja">ショップ</p>
+          <p class="service-card__text">サーフボードやアクセサリーなど、厳選したアイテムを取り揃えています。</p>
+          <div class="service-card__img">
+            <img src="surf_img/california_board_company_lp_non_icon_assets/01_images/service_shop_interior.png" alt="Surf shop">
+          </div>
+          <a href="shop.html" class="service-card__link">VIEW MORE <span>&rarr;</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRANDS ===== -->
+  <section class="brands">
+    <div class="container">
+      <p class="section-label">BRANDS</p>
+      <div class="brand-marquee">
+        <div class="brand-track">
+          <div class="brand-item"><img src="images/brands/billabong2.png" alt="BILLABONG"></div>
+          <div class="brand-item"><img src="images/brands/eye-wave.png" alt="Sharp Eye"></div>
+          <div class="brand-item"><img src="images/brands/justice-surfboard.png" alt="JUSTICE SURFBOARD"></div>
+          <div class="brand-item"><img src="images/brands/lbs.png" alt="LBS"></div>
+          <div class="brand-item"><img src="images/brands/medium.png" alt="MEDIUM"></div>
+          <div class="brand-item"><img src="images/brands/fu-wax.png" alt="FU・WAX"></div>
+          <div class="brand-item"><img src="images/brands/pro-lite.png" alt="PRO-LITE"></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/billabong2.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/eye-wave.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/justice-surfboard.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/lbs.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/medium.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/fu-wax.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/pro-lite.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/billabong2.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/eye-wave.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/justice-surfboard.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/lbs.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/medium.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/fu-wax.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/pro-lite.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/billabong2.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/eye-wave.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/justice-surfboard.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/lbs.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/medium.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/fu-wax.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/pro-lite.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/billabong2.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/eye-wave.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/justice-surfboard.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/lbs.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/medium.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/fu-wax.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/pro-lite.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/billabong2.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/eye-wave.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/justice-surfboard.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/lbs.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/medium.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/fu-wax.png" alt=""></div>
+          <div class="brand-item" aria-hidden="true"><img src="images/brands/pro-lite.png" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div class="footer__logo">
+        <a href="index.html">
+          <img src="images/logo-white.png" alt="North River Surf">
+        </a>
+        <a href="https://www.instagram.com/north_river_surf" target="_blank" rel="noopener" class="footer__social" aria-label="Instagramを見る">
+          <img src="surf_img/california_board_company_lp_icons_png/08_social_instagram_icon.png" alt="Instagram">
+        </a>
+      </div>
+      <div class="footer__contact">
+        <p class="footer__label">CONTACT</p>
+        <ul class="footer__contact-list">
+          <li>
+            <img src="surf_img/california_board_company_lp_icons_png/05_contact_phone_icon.png" alt="Phone">
+            090-2379-5241
+          </li>
+          <li>
+            <img src="surf_img/california_board_company_lp_icons_png/06_contact_email_icon.png" alt="Email">
+            nrs1173.com
+          </li>
+          <li>
+            <img src="surf_img/california_board_company_lp_icons_png/07_contact_location_pin_icon.png" alt="Location">
+            〒920-0268 石川県河北郡内灘町ハマナス１−１３４
+          </li>
+        </ul>
+      </div>
+      <div class="footer__menu">
+        <p class="footer__label">MENU</p>
+        <ul class="footer__menu-list">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="services.html">SERVICES</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>&copy; North River Surf. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=1"></script>
+</body>
+</html>

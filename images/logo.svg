@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 222" role="img" aria-label="NAMELESS">
+  <title>ネームレス nameless</title>
+  <defs>
+    <style>
+      .word { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-style: italic; }
+    </style>
+    <!-- 帆：右辺直線・左辺曲線、底辺は左下がりに傾ける。右へ倒した傾き。2枚で共有して同じ大きさにする -->
+    <!-- 頂点(上・右寄り) → 右辺直線↓ → 底辺(左下がり)← → 左辺曲線↗で頂点へ -->
+    <path id="sail" d="M262,18 L236,188 L142,224 Q158,88 262,18 Z"/>
+  </defs>
+
+  <!-- 背後の赤×黒アイコン＝同サイズの帆2枚（右に傾き、黒を右上にずらして重ねる） -->
+  <g>
+    <!-- 赤い帆（左・前面） -->
+    <use href="#sail" fill="#E1483B"/>
+    <!-- 黒い帆（右・頂点が高い）：上部中央で赤に重なる -->
+    <use href="#sail" fill="#1A1A22" transform="translate(38,-6)"/>
+  </g>
+
+  <!-- 「MEL」の中央のEの背景を白にする（テキストの下に白ブロック） -->
+  <polygon points="196,103 236,103 227,153 187,153" fill="#FFFFFF"/>
+
+  <!-- NAMELESS（青・太字イタリック）。帆と重なる部分に白いフチを入れて分離（画像と同じ） -->
+  <text class="word" x="220" y="150" text-anchor="middle"
+        font-size="60" letter-spacing="2"
+        fill="#2E6BC6" stroke="#FFFFFF" stroke-width="7"
+        stroke-linejoin="round" paint-order="stroke">NAMELESS</text>
+</svg>

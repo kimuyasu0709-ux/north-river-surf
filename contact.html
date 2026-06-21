@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT | North River Surf</title>
+  <link rel="stylesheet" href="css/style.css?v=27">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="images/logo-white.png" alt="North River Surf" class="logo-img logo-img--white">
+        <img src="images/logo.png" alt="North River Surf" class="logo-img logo-img--black">
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-list__item">HOME</a></li>
+          <li><a href="services.html" class="nav-list__item">SERVICES</a></li>
+          <li><a href="about.html" class="nav-list__item">ABOUT</a></li>
+          <li><a href="contact.html" class="nav-list__item active">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-header__title">CONTACT</h1>
+      <nav class="breadcrumb" aria-label="パンくず">
+        <a href="index.html">HOME</a>
+        <span>/</span>
+        <span class="breadcrumb__current">CONTACT</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact">
+    <div class="container">
+      <p class="section-label">CONTACT</p>
+      <h2 class="section-title">お問い合わせ</h2>
+      <p class="section-desc">スクール・レンタルのご予約や商品についての質問など、お気軽にお問い合わせください。</p>
+
+      <div class="contact__layout">
+
+        <!-- フォーム -->
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <label class="form-label" for="name">お名前 <span class="req">必須</span></label>
+            <input class="form-input" type="text" id="name" name="name" placeholder="山田 太郎">
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="email">メールアドレス <span class="req">必須</span></label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="example@mail.com">
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="tel">電話番号</label>
+            <input class="form-input" type="tel" id="tel" name="tel" placeholder="例：090-1234-5678">
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="type">お問い合わせ種別</label>
+            <select class="form-input" id="type" name="type">
+              <option value="">選択してください</option>
+              <option value="school">スクール</option>
+              <option value="rental">レンタル</option>
+              <option value="product">商品</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="message">メッセージ <span class="req">必須</span></label>
+            <textarea class="form-input" id="message" name="message" rows="6" placeholder="お問い合わせ内容をご記入ください。"></textarea>
+          </div>
+          <label class="form-consent">
+            <input type="checkbox" name="consent">
+            <span>個人情報の取扱いに同意する</span>
+          </label>
+          <div class="form-submit">
+            <button type="submit" class="btn-yellow">送信する <span>&rarr;</span></button>
+          </div>
+        </form>
+
+        <!-- 店舗情報 -->
+        <aside class="contact-info">
+          <h3 class="contact-info__title">SHOP INFORMATION</h3>
+          <ul class="contact-info__list">
+            <li>
+              <img src="surf_img/california_board_company_lp_icons_png/05_contact_phone_icon.png" alt="Phone">
+              <div>
+                <span class="contact-info__label">TEL</span>
+                090-2379-5241
+              </div>
+            </li>
+            <li>
+              <img src="surf_img/california_board_company_lp_icons_png/06_contact_email_icon.png" alt="Email">
+              <div>
+                <span class="contact-info__label">WEB</span>
+                <a href="https://nrs1173.com" target="_blank" rel="noopener">nrs1173.com</a>
+              </div>
+            </li>
+            <li>
+              <img src="surf_img/california_board_company_lp_icons_png/07_contact_location_pin_icon.png" alt="Location">
+              <div>
+                <span class="contact-info__label">ADDRESS</span>
+                〒920-0268<br>石川県河北郡内灘町ハマナス１−１３４
+              </div>
+            </li>
+            <li>
+              <div class="contact-info__icon-blank"></div>
+              <div>
+                <span class="contact-info__label">営業時間</span>
+                10:00 - 21:00
+              </div>
+            </li>
+            <li>
+              <div class="contact-info__icon-blank"></div>
+              <div>
+                <span class="contact-info__label">定休日</span>
+                無休
+              </div>
+            </li>
+            <li>
+              <img src="surf_img/california_board_company_lp_icons_png/08_social_instagram_icon.png" alt="Instagram">
+              <div>
+                <span class="contact-info__label">INSTAGRAM</span>
+                <a href="https://www.instagram.com/north_river_surf" target="_blank" rel="noopener">@north_river_surf</a>
+              </div>
+            </li>
+          </ul>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div class="footer__logo">
+        <a href="index.html">
+          <img src="images/logo-white.png" alt="North River Surf">
+        </a>
+        <a href="https://www.instagram.com/north_river_surf" target="_blank" rel="noopener" class="footer__social" aria-label="Instagramを見る">
+          <img src="surf_img/california_board_company_lp_icons_png/08_social_instagram_icon.png" alt="Instagram">
+        </a>
+      </div>
+      <div class="footer__contact">
+        <p class="footer__label">CONTACT</p>
+        <ul class="footer__contact-list">
+          <li>
+            <img src="surf_img/california_board_company_lp_icons_png/05_contact_phone_icon.png" alt="Phone">
+            090-2379-5241
+          </li>
+          <li>
+            <img src="surf_img/california_board_company_lp_icons_png/06_contact_email_icon.png" alt="Email">
+            nrs1173.com
+          </li>
+          <li>
+            <img src="surf_img/california_board_company_lp_icons_png/07_contact_location_pin_icon.png" alt="Location">
+            〒920-0268 石川県河北郡内灘町ハマナス１−１３４
+          </li>
+        </ul>
+      </div>
+      <div class="footer__menu">
+        <p class="footer__label">MENU</p>
+        <ul class="footer__menu-list">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="services.html">SERVICES</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>&copy; North River Surf. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=1"></script>
+</body>
+</html>
